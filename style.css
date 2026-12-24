@@ -186,6 +186,7 @@ h2{
 #reasons{
     text-align: center;
     border-top:5px solid #6B2025;
+    padding-top: 2%;
 }
 
 .primera > p, .segunda > p, .tercera > p {
